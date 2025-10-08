@@ -1,9 +1,20 @@
 fn main() {
-    println!("Hello, world!");
+    let mut day: i8 = 27;
 
-    println!("My name is Joseph Chikeme");
+    loop {
+        day -= 1;
+        if day == 0 {
+            break;
+        } else if day == 2 {
+            println!("is two day");
+            // break;
+        } else if day == 20 {
+            println!("is twenty day");
+            continue;
+        } else {
+            println!("day is {}", day);
+        }
 
-    print!("currently learning Rust");
-
-    print!(" Using print vs println");
+        println!("looping day {}", day);
+    }
 }
