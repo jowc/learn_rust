@@ -17,4 +17,11 @@ fn main() {
 
         println!("looping day {}", day);
     }
+
+    day = 10;
+
+    while day > 0 {
+        day -= 1;
+        println!("while day is {}", day);
+    }
 }
