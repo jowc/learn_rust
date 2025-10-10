@@ -1,4 +1,20 @@
+fn color_to_number(color: &str) -> u32 {
+
+ match color {
+    "red" => return 1,
+    "green" => return 2,
+    "blue" => return 3,
+    _ => 0
+ }
+
+}
+
 fn main() {
+
+    let color = color_to_number("orange");
+
+    println!("{color}");
+
     let mut day: i8 = 27;
 
     loop {
