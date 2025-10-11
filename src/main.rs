@@ -1,43 +1,32 @@
-fn color_to_number(color: &str) -> u32 {
+fn color_to_number(color: &str) {
+    match color {
+        "red" => println!("color code is: 1"),
+        "green" => println!("color code is: 2"),
+        "blue" => println!("color code is: 3"),
+        _ => println!("color code is: 0"),
+    }
+}
 
- match color {
-    "red" => return 1,
-    "green" => return 2,
-    "blue" => return 3,
-    _ => 0
- }
+fn factorial(number: u32) {
+    let mut sum = 1;
+    let mut count = 0;
 
+    for _ in 1..number {
+        if sum == 1 {
+            count += 1;
+            sum = number * (number - count);
+        } else {
+            sum *= number - count;
+        }
+        
+        count += 1;
+    }
+
+    println!("factorial of {number}: {sum}")
 }
 
 fn main() {
+    color_to_number("blue");
 
-    let color = color_to_number("orange");
-
-    println!("{color}");
-
-    let mut day: i8 = 27;
-
-    loop {
-        day -= 1;
-        if day == 0 {
-            break;
-        } else if day == 2 {
-            println!("is two day");
-            // break;
-        } else if day == 20 {
-            println!("is twenty day");
-            continue;
-        } else {
-            println!("day is {}", day);
-        }
-
-        println!("looping day {}", day);
-    }
-
-    day = 10;
-
-    while day > 0 {
-        day -= 1;
-        println!("while day is {}", day);
-    }
+    factorial(5);
 }
