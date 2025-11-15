@@ -1,9 +1,16 @@
 fn main() {
-    println!("Hello, world!");
+    struct Man {
+        hair_color: String,
+        height: i16,
+        skin_tone: String
+    }
 
-    println!("My name is Joseph Chikeme");
 
-    print!("currently learning Rust");
+    let man = Man {
+        hair_color: String::from("black"),
+        height: 182,
+        skin_tone: String::from("brown")
+    };
 
-    print!(" Using print vs println");
+    println!("You are a man with this characteristics: {:?}", man.hair_color)
 }
